@@ -1,0 +1,136 @@
+.python-course {
+	width: min(1120px, 100%);
+	margin: 0 auto;
+	padding: 28px 20px 48px;
+}
+
+.python-intro {
+	margin-bottom: 36px;
+	text-align: center;
+}
+
+.python-kicker {
+	margin-bottom: 8px;
+	color: var(--accent);
+	font-size: 14px;
+	font-weight: 700;
+}
+
+.python-intro h1 {
+	margin-bottom: 10px;
+	color: var(--text);
+	font-size: 34px;
+}
+
+.python-intro > p:last-child {
+	color: var(--muted);
+	line-height: 1.8;
+}
+
+.python-stage {
+	margin-top: 32px;
+}
+
+.stage-heading {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	margin-bottom: 16px;
+}
+
+.stage-heading > span {
+	display: grid;
+	flex: 0 0 44px;
+	width: 44px;
+	height: 44px;
+	place-items: center;
+	border-radius: 50%;
+	background: var(--accent);
+	color: var(--accent-contrast);
+	font-weight: 700;
+}
+
+.stage-heading h2 {
+	margin-bottom: 4px;
+	color: var(--text);
+	font-size: 23px;
+}
+
+.stage-heading p {
+	color: var(--muted);
+	line-height: 1.6;
+}
+
+.python-lesson-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.python-lesson {
+	min-width: 0;
+	padding: 20px;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	background: var(--surface);
+	box-shadow: var(--shadow);
+}
+
+.python-lesson h3 {
+	margin-bottom: 10px;
+	color: var(--accent);
+	font-size: 19px;
+}
+
+.python-lesson p {
+	margin-bottom: 14px;
+	color: var(--text);
+	line-height: 1.8;
+}
+
+.python-lesson p code {
+	direction: ltr;
+	unicode-bidi: isolate;
+}
+
+.python-lesson pre {
+	max-width: 100%;
+	margin: 0;
+	overflow-x: auto;
+	padding: 14px;
+	border: 1px solid var(--border);
+	border-radius: 6px;
+	background: var(--page-bg);
+	color: var(--text);
+	direction: ltr;
+	text-align: left;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.python-lesson pre code {
+	font-family: Consolas, 'Courier New', monospace;
+	font-size: 14px;
+}
+
+@media (max-width: 760px) {
+	.python-course {
+		padding: 24px 16px 36px;
+	}
+
+	.python-intro h1 {
+		font-size: 28px;
+	}
+
+	.python-lesson-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.python-stage {
+		margin-top: 28px;
+	}
+
+	.python-lesson {
+		padding: 16px;
+	}
+}

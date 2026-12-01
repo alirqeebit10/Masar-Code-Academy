@@ -1,0 +1,189 @@
+.css-course {
+	width: min(1120px, 100%);
+	margin: 0 auto;
+	padding: 28px 20px 48px;
+}
+
+.css-intro {
+	margin-bottom: 24px;
+	text-align: center;
+}
+
+.css-intro h1 {
+	margin-bottom: 10px;
+	color: var(--accent);
+	font-size: 34px;
+}
+
+.css-intro p {
+	color: var(--muted);
+	line-height: 1.8;
+}
+
+.css-lesson-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 16px;
+}
+
+.css-lesson {
+	min-width: 0;
+	padding: 20px;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	background: var(--surface);
+	box-shadow: var(--shadow);
+}
+
+.css-lesson h2 {
+	margin-bottom: 10px;
+	color: var(--accent);
+	font-size: 20px;
+}
+
+.css-lesson p {
+	margin-bottom: 14px;
+	color: var(--text);
+	line-height: 1.8;
+}
+
+.css-lesson pre {
+	max-width: 100%;
+	overflow-x: auto;
+	padding: 14px;
+	border: 1px solid var(--border);
+	border-radius: 6px;
+	background: var(--page-bg);
+	color: var(--text);
+	direction: ltr;
+	text-align: left;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.css-lesson code {
+	font-family: Consolas, 'Courier New', monospace;
+	font-size: 14px;
+}
+
+.css-lesson p code {
+	direction: ltr;
+	unicode-bidi: isolate;
+}
+
+.css-playground {
+	margin-top: 32px;
+	padding: 24px;
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	background: var(--surface);
+	box-shadow: var(--shadow);
+}
+
+.playground-heading {
+	margin-bottom: 20px;
+}
+
+.playground-heading h2,
+.playground-result h3 {
+	margin-bottom: 8px;
+	color: var(--accent);
+}
+
+.playground-heading p {
+	color: var(--muted);
+}
+
+.playground-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	gap: 20px;
+	align-items: start;
+}
+
+.playground-editor label {
+	display: block;
+	margin-bottom: 8px;
+	color: var(--text);
+	font-weight: 600;
+}
+
+#css-code {
+	width: 100%;
+	min-height: 360px;
+	padding: 16px;
+	border: 1px solid var(--border);
+	border-radius: 6px;
+	background: var(--page-bg);
+	color: var(--text);
+	direction: ltr;
+	text-align: left;
+	font: 14px/1.6 Consolas, 'Courier New', monospace;
+	resize: vertical;
+}
+
+.playground-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-top: 12px;
+}
+
+.playground-actions button {
+	gap: 8px;
+	border: 1px solid var(--border);
+	border-radius: 6px;
+}
+
+.playground-run {
+	background: var(--accent);
+	color: var(--accent-contrast);
+}
+
+.playground-reset {
+	background: var(--surface-raised);
+	color: var(--text);
+}
+
+.playground-status {
+	min-height: 1.5em;
+	margin-top: 8px;
+	color: var(--muted);
+	font-size: 14px;
+}
+
+.playground-result h3 {
+	margin-bottom: 12px;
+}
+
+#css-preview {
+	display: block;
+	width: 100%;
+	min-height: 360px;
+	border: 1px solid var(--border);
+	border-radius: 6px;
+	background: #f3f7f5;
+}
+
+@media (max-width: 760px) {
+	.css-course {
+		padding: 24px 16px 36px;
+	}
+
+	.css-lesson-grid {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.css-playground {
+		padding: 18px 14px;
+	}
+
+	.playground-layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	#css-code,
+	#css-preview {
+		min-height: 300px;
+	}
+}

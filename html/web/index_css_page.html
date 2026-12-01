@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسار كود | دروس CSS</title>
+    <link rel="stylesheet" href="../../css/all.min.css">
+    <link rel="stylesheet" href="../../CSS_files/style.css">
+    <link rel="stylesheet" href="../../CSS_files/style_css_page.css">
+</head>
+<body>
+    <header>
+        <h2>أكاديمية مسار كود</h2>
+        <div class="header-actions">
+            <button class="theme-toggle" type="button" aria-label="تفعيل الوضع الليلي" title="تفعيل الوضع الليلي">
+                <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            </button>
+            <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="site-navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav id="site-navigation" aria-label="التنقل الرئيسي">
+            <ul>
+                <li><a href="../../index.html">الرئيسية</a></li>
+                <li><a href="../index_courses_page.html">الدورات</a></li>
+                <li><a href="../index_about.html">عن الأكاديمية</a></li>
+                <li><a href="../index_contactus.html">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="css-course">
+        <section class="css-intro" aria-labelledby="css-title">
+            <h1 id="css-title">دروس CSS</h1>
+            <p>تعلم تنسيق صفحات الويب خطوة بخطوة، من كتابة القواعد إلى بناء تخطيطات متجاوبة.</p>
+        </section>
+
+        <section class="css-lesson-grid" aria-label="دروس CSS">
+            <article class="css-lesson">
+                <h2>1. تركيب قاعدة CSS</h2>
+                <p>تتكون القاعدة من محدد يختار العنصر، ثم خاصية وقيمة بين أقواس معقوفة.</p>
+                <pre><code>h1 {
+    color: #087e78;
+    font-size: 32px;
+}</code></pre>
+            </article>
+
+            <article class="css-lesson">
+                <h2>2. محددات العناصر</h2>
+                <p>اختر العناصر باسم الوسم، أو استخدم النقطة للصنف و# للمعرّف.</p>
+                <pre><code>p {
+    color: #4b6471;
+}
+
+.notice {
+    padding: 16px;
+}
+
+#page-title {
+    text-align: center;
+}</code></pre>
+            </article>
+
+            <article class="css-lesson">
+                <h2>3. الألوان والخلفيات</h2>
+                <p>يمكن تحديد لون النص والخلفية بقيمة HEX أو RGB أو باسم لون معروف.</p>
+                <pre><code>.panel {
+    color: #183247;
+    background-color: #e8f1ed;
+}</code></pre>
+            </article>
+
+            <article class="css-lesson">
+                <h2>4. نموذج الصندوق</h2>
+                <p>يتحكم <code>padding</code> بالمسافة داخل العنصر، و<code>margin</code> بالمسافة خارجه، بينما يحدد <code>border</code> إطاره.</p>
+                <pre><code>.card {
+    box-sizing: border-box;
+    padding: 20px;
+    margin: 12px;
+    border: 1px solid #cbd8d4;
+}</code></pre>
+            </article>
+
+            <article class="css-lesson">
+                <h2>5. تنسيق النصوص</h2>
+                <p>اضبط حجم الخط وارتفاع السطر والوزن والمحاذاة لتحسين القراءة.</p>
+                <pre><code>.article-text {
+    font-size: 18px;
+    line-height: 1.8;
+    font-weight: 400;
+    text-align: right;
+}</code></pre>
+            </article>
+
+            <article class="css-lesson">
+                <h2>6. الحدود والزوايا</h2>
+                <p>أضف إطارًا واضحًا وزوايا خفيفة للعناصر التي تحتاج إلى إبراز.</p>
+                <pre><code>.profile {
+    border: 1px solid #cbd8d4;
+    border-radius: 8px;
+    background: #ffffff;
+}</code></pre>
+            </article>
+
+            <article class="css-lesson">
+                <h2>7. التخطيط باستخدام Flexbox</h2>
+                <p>يساعد Flexbox على ترتيب العناصر في صف أو عمود وتوزيع المسافات بينها.</p>
+                <pre><code>.toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}</code></pre>
+            </article>
+
+            <article class="css-lesson">
+                <h2>8. التخطيط باستخدام Grid</h2>
+                <p>أنشئ أعمدة وصفوفًا متناسقة، واستخدم <code>minmax</code> لتحديد قياسات مرنة.</p>
+                <pre><code>.cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}</code></pre>
+            </article>
+
+            <article class="css-lesson">
+                <h2>9. حالات التفاعل</h2>
+                <p>تغير المحددات مثل <code>:hover</code> و<code>:focus-visible</code> مظهر العنصر عند التفاعل معه.</p>
+                <pre><code>a:hover {
+    color: #066660;
+}
+
+button:focus-visible {
+    outline: 3px solid #39b9a7;
+    outline-offset: 3px;
+}</code></pre>
+            </article>
+
+            <article class="css-lesson">
+                <h2>10. تصميم متجاوب مع الشاشات</h2>
+                <p>تستخدم الاستعلامات الإعلامية لتعديل التخطيط عند صغر مساحة الشاشة.</p>
+                <pre><code>@media (max-width: 700px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}</code></pre>
+            </article>
+        </section>
+
+        <section class="css-playground" aria-labelledby="playground-title">
+            <div class="playground-heading">
+                <h2 id="playground-title">بيئة تنفيذ CSS</h2>
+                <p>عدّل التنسيقات وشاهد تأثيرها على البطاقة التجريبية.</p>
+            </div>
+            <div class="playground-layout">
+                <div class="playground-editor">
+                    <label for="css-code">كود CSS</label>
+                    <textarea id="css-code" spellcheck="false" dir="ltr">.demo-card {
+    max-width: 420px;
+    padding: 28px;
+    border: 2px solid #087e78;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #183247;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(24, 50, 71, 0.14);
+}
+
+.demo-card h2 {
+    margin: 12px 0;
+    color: #087e78;
+}
+
+.demo-card p {
+    line-height: 1.8;
+}
+
+.demo-button {
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 6px;
+    background: #087e78;
+    color: #ffffff;
+}</textarea>
+                    <div class="playground-actions">
+                        <button class="playground-run" id="run-css" type="button">
+                            <i class="fa-solid fa-play" aria-hidden="true"></i>
+                            تشغيل
+                        </button>
+                        <button class="playground-reset" id="reset-css" type="button">
+                            <i class="fa-solid fa-rotate-left" aria-hidden="true"></i>
+                            استعادة المثال
+                        </button>
+                    </div>
+                    <p class="playground-status" id="playground-status" role="status" aria-live="polite"></p>
+                </div>
+                <div class="playground-result">
+                    <h3>المعاينة</h3>
+                    <iframe id="css-preview" title="معاينة تنسيق CSS" sandbox="allow-same-origin"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../../Javascript/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسار كود | تعلم Python</title>
+    <link rel="stylesheet" href="../../css/all.min.css">
+    <link rel="stylesheet" href="../../CSS_files/style.css">
+    <link rel="stylesheet" href="../../CSS_files/style_python_page.css">
+</head>
+<body>
+    <header>
+        <h2>أكاديمية مسار كود</h2>
+        <div class="header-actions">
+            <button class="theme-toggle" type="button" aria-label="تفعيل الوضع الليلي" title="تفعيل الوضع الليلي">
+                <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            </button>
+            <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" aria-controls="site-navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+        <nav id="site-navigation" aria-label="التنقل الرئيسي">
+            <ul>
+                <li><a href="../../index.html">الرئيسية</a></li>
+                <li><a href="../index_courses_page.html">الدورات</a></li>
+                <li><a href="../index_about.html">عن الأكاديمية</a></li>
+                <li><a href="../index_contactus.html">تواصل معنا</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="python-course">
+        <section class="python-intro" aria-labelledby="python-title">
+            <p class="python-kicker">مسار تعليمي متدرج</p>
+            <h1 id="python-title">تعلم Python من البداية إلى الاحتراف</h1>
+            <p>ابدأ بكتابة أول سطر، ثم تقدم إلى بناء البرامج وتنظيمها واختبارها.</p>
+        </section>
+
+        <section class="python-stage" aria-labelledby="stage-beginner">
+            <div class="stage-heading">
+                <span>01</span>
+                <div>
+                    <h2 id="stage-beginner">مرحلة المبتدئ</h2>
+                    <p>التعرف على اللغة وكتابة تعليمات بسيطة.</p>
+                </div>
+            </div>
+            <div class="python-lesson-grid">
+                <article class="python-lesson">
+                    <h3>1. الطباعة وإدخال البيانات</h3>
+                    <p>تعرض <code>print</code> النتائج، وتقرأ <code>input</code> ما يكتبه المستخدم كنص.</p>
+                    <pre><code>name = input('ما اسمك؟ ')
+print(f'مرحباً يا {name}!')
+print('أول برنامج لي')</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>2. المتغيرات وأسلوب تسميتها</h3>
+                    <p>أنشئ المتغير بإسناد قيمة إليه مباشرة. استخدم أسماء واضحة و<code>snake_case</code>، واكتب الثوابت المتعارف عليها بحروف كبيرة.</p>
+                    <pre><code>student_name = 'Sara'
+score = 95
+MAX_ATTEMPTS = 3
+
+score = score + 2</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>3. أنواع البيانات والتحويل بينها</h3>
+                    <p>تعرف على النصوص والأعداد والقيم المنطقية، وحوّل المدخلات إلى النوع الذي تحتاجه.</p>
+                    <pre><code>age = int(input('العمر: '))
+height = 1.68
+is_student = True
+nickname = 'Nora'
+unknown_value = None
+
+print(type(age))</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>4. العمليات الحسابية والمقارنة</h3>
+                    <p>استخدم العمليات للحساب والمقارنة، مثل باقي القسمة والأس والتساوي.</p>
+                    <pre><code>total = 17 + 5
+remainder = total % 3
+power = 2 ** 4
+is_adult = age &gt;= 18
+same_value = total == 22</code></pre>
+                </article>
+            </div>
+        </section>
+
+        <section class="python-stage" aria-labelledby="stage-foundation">
+            <div class="stage-heading">
+                <span>02</span>
+                <div>
+                    <h2 id="stage-foundation">مرحلة التأسيس</h2>
+                    <p>التحكم في سير البرنامج وتجميع البيانات والتعليمات.</p>
+                </div>
+            </div>
+            <div class="python-lesson-grid">
+                <article class="python-lesson">
+                    <h3>5. الشروط if وelif وelse</h3>
+                    <p>نفّذ مساراً مختلفاً بحسب تحقق الشرط.</p>
+                    <pre><code>if score &gt;= 90:
+    print('ممتاز')
+elif score &gt;= 60:
+    print('ناجح')
+else:
+    print('حاول مرة أخرى')</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>6. حلقة for</h3>
+                    <p>استخدم <code>for</code> للمرور على عناصر مجموعة أو لتكرار عدد معروف من المرات.</p>
+                    <pre><code>for number in range(1, 6):
+    print(number)
+
+languages = ['Python', 'HTML', 'CSS']
+for language in languages:
+    print(language)</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>7. حلقة while والتحكم بالتكرار</h3>
+                    <p>تستمر <code>while</code> ما دام الشرط صحيحاً. استخدم <code>break</code> للإيقاف و<code>continue</code> لتجاوز دورة.</p>
+                    <pre><code>attempt = 0
+while attempt &lt; 3:
+    attempt += 1
+    if attempt == 2:
+        continue
+    print(attempt)</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>8. الدوال والقيم المعادة</h3>
+                    <p>تجمع الدوال عملاً قابلاً لإعادة الاستخدام. مرر القيم كوسائط وأعد النتيجة باستخدام <code>return</code>.</p>
+                    <pre><code>def calculate_total(price, quantity=1):
+    return price * quantity
+
+total = calculate_total(12.5, quantity=3)
+print(total)</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>9. القوائم والقواميس والمجموعات</h3>
+                    <p>اختر بنية البيانات وفق الحاجة: ترتيب قابل للتعديل، مفاتيح وقيم، أو عناصر فريدة.</p>
+                    <pre><code>tasks = ['قراءة', 'تدريب']
+tasks.append('مراجعة')
+
+student = {'name': 'Sara', 'score': 95}
+unique_scores = {90, 95, 95}</code></pre>
+                </article>
+            </div>
+        </section>
+
+        <section class="python-stage" aria-labelledby="stage-intermediate">
+            <div class="stage-heading">
+                <span>03</span>
+                <div>
+                    <h2 id="stage-intermediate">المرحلة المتوسطة</h2>
+                    <p>كتابة شيفرة أوضح والتعامل مع الملفات والأخطاء والوحدات.</p>
+                </div>
+            </div>
+            <div class="python-lesson-grid">
+                <article class="python-lesson">
+                    <h3>10. النصوص والتنسيق</h3>
+                    <p>توفر النصوص أدوات للبحث والتقسيم والتنظيف، وتسهل f-strings إدراج القيم.</p>
+                    <pre><code>full_name = '  Sara Ali  '.strip()
+words = full_name.split()
+message = f'أهلاً {words[0]}'
+print(message)</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>11. القوائم المختصرة</h3>
+                    <p>أنشئ قائمة جديدة بتعبير موجز يتضمن قيمة وشرطاً اختيارياً.</p>
+                    <pre><code>numbers = [1, 2, 3, 4, 5, 6]
+squares = [n ** 2 for n in numbers]
+even_squares = [n ** 2 for n in numbers if n % 2 == 0]</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>12. معالجة الأخطاء</h3>
+                    <p>التقط الأخطاء المتوقعة برسائل مفيدة بدلاً من إنهاء البرنامج فجأة.</p>
+                    <pre><code>try:
+    age = int(input('العمر: '))
+except ValueError:
+    print('أدخل رقماً صحيحاً')
+else:
+    print(f'عمرك {age} سنة')</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>13. قراءة الملفات وكتابتها</h3>
+                    <p>استخدم <code>with</code> لإدارة الملف وإغلاقه تلقائياً بعد الانتهاء.</p>
+                    <pre><code>from pathlib import Path
+
+file_path = Path('notes.txt')
+file_path.write_text('درس Python', encoding='utf-8')
+content = file_path.read_text(encoding='utf-8')
+print(content)</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>14. الوحدات ونقطة بدء البرنامج</h3>
+                    <p>قسّم العمل إلى وحدات واستورد المكتبات المطلوبة. يحمي الشرط الأخير نقطة تشغيل الملف.</p>
+                    <pre><code>import math
+from datetime import date
+
+def main():
+    print(math.sqrt(81))
+    print(date.today())
+
+if __name__ == '__main__':
+    main()</code></pre>
+                </article>
+            </div>
+        </section>
+
+        <section class="python-stage" aria-labelledby="stage-advanced">
+            <div class="stage-heading">
+                <span>04</span>
+                <div>
+                    <h2 id="stage-advanced">المرحلة المتقدمة والاحترافية</h2>
+                    <p>بناء تطبيقات قابلة للتوسع والاختبار والصيانة.</p>
+                </div>
+            </div>
+            <div class="python-lesson-grid">
+                <article class="python-lesson">
+                    <h3>15. البرمجة كائنية التوجه</h3>
+                    <p>تجمع الفئة البيانات والسلوك المرتبط بها، ويُنشأ الكائن من الفئة.</p>
+                    <pre><code>class Course:
+    def __init__(self, title):
+        self.title = title
+
+    def describe(self):
+        return f'الدورة: {self.title}'
+
+course = Course('Python')
+print(course.describe())</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>16. التلميحات والبيانات المنظمة</h3>
+                    <p>توضح تلميحات الأنواع شكل القيم المتوقعة، وتساعد <code>dataclass</code> في تعريف أصناف البيانات.</p>
+                    <pre><code>from dataclasses import dataclass
+
+@dataclass
+class Product:
+    name: str
+    price: float
+
+def total_price(product: Product, count: int) -&gt; float:
+    return product.price * count</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>17. الاختبارات والتوثيق</h3>
+                    <p>اختبر السلوك المتوقع ووثّق وظيفة الدوال ليسهل تطوير البرنامج لاحقاً.</p>
+                    <pre><code>def add(first, second):
+    """Return the sum of two numbers."""
+    return first + second
+
+def test_add():
+    assert add(2, 3) == 5</code></pre>
+                </article>
+                <article class="python-lesson">
+                    <h3>18. بيئة العمل وجودة المشروع</h3>
+                    <p>اعزل اعتمادات المشروع في بيئة افتراضية، ثم شغّل الاختبارات قبل مشاركة التغييرات.</p>
+                    <pre><code>python -m venv .venv
+python -m pip install pytest
+python -m pytest</code></pre>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <script src="../../Javascript/main.js"></script>
+</body>
+</html>

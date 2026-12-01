@@ -1,0 +1,213 @@
+main {
+    color: var(--text);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    padding: 0 15px 20px;
+}
+
+.card {
+    width: auto;
+    min-height: 700px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin: 0;
+    padding: 20px 30px;
+}
+
+.card h1 {
+    color: var(--accent);
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+}
+
+.card h3 span {
+    color: var(--accent);
+}
+
+.table-contaner {
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+    box-shadow: var(--shadow);
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    background-color: var(--surface-raised);
+    color: var(--text);
+    text-align: center;
+    border-collapse: collapse;
+    border-radius: 10px;
+}
+
+thead th {
+    height: 40px;
+    background-color: var(--accent);
+    color: var(--accent-contrast);
+    font-size: 15px;
+}
+
+tbody td {
+    padding: 20px;
+    font-size: 15px;
+    border-bottom: 1px solid var(--border);
+}
+
+tbody tr:hover {
+    background-color: var(--surface);
+}
+
+.html-lessons {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lesson + .lesson {
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+}
+
+.lesson h2 {
+    margin-bottom: 8px;
+    color: var(--accent);
+    font-size: 20px;
+}
+
+.lesson p {
+    margin-bottom: 12px;
+    line-height: 1.8;
+}
+
+.lesson-code {
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--page-bg);
+    color: var(--text);
+    direction: ltr;
+    text-align: left;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.lesson-code code {
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 14px;
+}
+
+.lesson p code {
+    direction: ltr;
+    unicode-bidi: isolate;
+}
+
+.code-editor {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 30px auto;
+    text-align: left;
+    background: var(--surface-raised);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+.code-editor h2{
+    text-align: right;
+    font-size: 20px;
+    color: var(--accent);
+    margin-bottom: 15px;
+}
+
+textarea{
+    width: 100%;
+    height: 120px;
+    padding: 15px;
+    font-size: 16px;
+    background: var(--page-bg);
+    border-radius: 15px;
+    color: var(--text);
+    border: 1px solid var(--border);
+    resize: vertical;
+    box-sizing: border-box;
+}
+
+.code-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 25px;
+    cursor: pointer;
+    border-radius: 15px;
+    border: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.run-btn {
+    background: var(--accent);
+    color: var(--accent-contrast);
+}
+
+.copy-btn {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+button:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.08);
+}
+
+.code-editor h3{
+    text-align: right;
+    margin-top: 20px;
+    color: var(--text);
+}
+
+iframe{
+    width: 100%;
+    height: 300px;
+    margin-top: 15px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    background: #fff;
+}
+
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    main > .card {
+        min-height: 0;
+        padding: 20px 16px;
+    }
+
+    .table-contaner {
+        overflow-x: auto;
+    }
+
+    tbody td {
+        padding: 12px 8px;
+    }
+}

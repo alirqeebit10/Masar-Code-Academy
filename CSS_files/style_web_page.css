@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: block;
+}
+
+.web-page {
+    color: var(--text);
+    width: min(1120px, 100%);
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.web-page h1 {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.web-page h4 {
+    font-size: 25px;
+    margin-bottom: 15px;
+    color: var(--accent);
+}
+
+.web-page p {
+    margin-bottom: 15px;
+}
+
+.web-page h5 {
+    font-size: 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: min(350px, 100%);
+    min-height: 400px;
+    text-align: center;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 30px 25px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    color: var(--text);
+}
+
+.fa-brands {
+    font-size: 60px;
+    margin-bottom: 30px;
+    color: var(--accent);
+}
+
+.card h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.card-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: var(--accent);
+    color: var(--accent-contrast);
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.card-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow);
+}
+
+.card-btn:not(a) {
+    cursor: default;
+}
+
+.card-btn:not(a):hover {
+    transform: none;
+    box-shadow: none;
+}
+
+@media (max-width: 600px) {
+    .web-page {
+        padding: 20px 16px;
+    }
+
+    .web-page h4 {
+        font-size: 21px;
+    }
+}
+
